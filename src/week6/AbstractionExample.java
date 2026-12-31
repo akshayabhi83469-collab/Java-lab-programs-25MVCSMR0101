@@ -61,5 +61,4 @@ can have abstract & private,default,static methods
 constants only
 cannot create object
 
-
  */
