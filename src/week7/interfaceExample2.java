@@ -2,6 +2,10 @@ package week7;
 
 interface Payment {
     void pay();
+
+    default void smthg() {
+        System.out.println("i know smthg");
+    }
 }
 
 class UPI implements Payment {
@@ -28,6 +32,9 @@ public class interfaceExample2 {
         Payment obj2 = new CASH();
         obj1.pay();
         obj2.pay();
+
+        obj1.smthg();
+        obj2.smthg();
 
     }
 }
